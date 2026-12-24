@@ -2,6 +2,10 @@
 
 Voice role-play prototype for care students. Needs Python 3.10+, a Gemini API key, and an internet connection.
 
+## Demo video
+
+[Watch the 3-minute demo on Google Drive](https://drive.google.com/file/d/1zgxb4pyWBeRF7qoYWurC16WH4DkwUoQw/view?usp=sharing)
+
 ## Files
 
 - `app.py`: Streamlit interface
